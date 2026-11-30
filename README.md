@@ -27,6 +27,7 @@ yay -S oroboros
 - **Openastro v1.2** **[Here](https://github.com/Uthopik/openastro-astrology)**
 - **Maitreya v8.2** **[Here](https://github.com/Uthopik/maitreya-astrology)**
 - **Zodiac v0.7.1** **[Here](https://github.com/Uthopik/zodiac-astrology)**
+- Numerology in **Base 9** and **Base 22** **[Here](https://github.com/Uthopik/numerology)**
 
 <p align="center">
   <img src="share/oroboros3.png" alt="Captura centrada" width="800">
